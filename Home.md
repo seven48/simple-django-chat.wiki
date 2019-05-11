@@ -1,1 +1,1 @@
-Welcome to the gachichat wiki!
+Hello and welcome to gachichat wiki
